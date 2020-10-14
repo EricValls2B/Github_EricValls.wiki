@@ -1,6 +1,6 @@
 # Nokia 3310
 
-![Alt Text](https://upload.wikimedia.org/wikipedia/commons/3/31/Nokia_3310_blue.jpg)
+![Alt Text](https://github.com/EricValls2B/Github_EricValls/blob/development/Wikisources/Nokia3310.jpg)
 
 ## Caracteristicas:
 1. Rompe el suelo
